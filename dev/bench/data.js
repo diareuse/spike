@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795639275267,
+  "lastUpdate": 1796421592635,
   "repoUrl": "https://github.com/diareuse/spike",
   "entries": {
     "Benchmark": [
@@ -4285,6 +4285,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "spike open screen",
             "value": 0.0040134138560982005,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "hello@depasquale.wiki",
+            "name": "Viktor De Pasquale",
+            "username": "diareuse"
+          },
+          "distinct": true,
+          "id": "e20f46bda9f3bda15f01deaef428198347575689",
+          "message": "chore(deps): bump compose from 1.12.2 to 1.13.0\n\nBumps `compose` from 1.12.2 to 1.13.0.\n\nUpdates `org.jetbrains.compose:org.jetbrains.compose.gradle.plugin` from 1.12.2 to 1.13.0\n- [Release notes](https://github.com/JetBrains/compose-multiplatform/releases)\n- [Changelog](https://github.com/JetBrains/compose-multiplatform/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/JetBrains/compose-multiplatform/compare/v1.12.2...v1.13.0)\n\nUpdates `org.jetbrains.compose.runtime:runtime` from 1.12.2 to 1.13.0\n- [Release notes](https://github.com/JetBrains/compose-multiplatform/releases)\n- [Changelog](https://github.com/JetBrains/compose-multiplatform/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/JetBrains/compose-multiplatform/compare/v1.12.2...v1.13.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.jetbrains.compose:org.jetbrains.compose.gradle.plugin\n  dependency-version: 1.13.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n- dependency-name: org.jetbrains.compose.runtime:runtime\n  dependency-version: 1.13.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-04T22:03:29+01:00",
+          "tree_id": "e7945e667dc694f259c8da8a97ac370c45c173e3",
+          "url": "https://github.com/diareuse/spike/commit/e20f46bda9f3bda15f01deaef428198347575689"
+        },
+        "date": 1796421591462,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "spike clean build",
+            "value": 2823.64,
+            "unit": "ms"
+          },
+          {
+            "name": "spike ABI change",
+            "value": 1403.68,
+            "unit": "ms"
+          },
+          {
+            "name": "spike non-ABI change",
+            "value": 1346.835,
+            "unit": "ms"
+          },
+          {
+            "name": "spike resolve from graph",
+            "value": 5.137054611876994,
+            "unit": "us"
+          },
+          {
+            "name": "spike cold start",
+            "value": 244741.8755,
+            "unit": "us"
+          },
+          {
+            "name": "spike open screen",
+            "value": 0.00377159120469317,
             "unit": "us"
           }
         ]
