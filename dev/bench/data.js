@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796421595141,
+  "lastUpdate": 1796424421591,
   "repoUrl": "https://github.com/diareuse/spike",
   "entries": {
     "Benchmark": [
@@ -4339,6 +4339,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "spike open screen",
             "value": 0.00377159120469317,
+            "unit": "us"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "hello@depasquale.wiki",
+            "name": "Viktor De Pasquale",
+            "username": "diareuse"
+          },
+          "distinct": true,
+          "id": "76c73eb6c2507be09bc520a432dced0a4453ec21",
+          "message": "chore(deps): bump ktor from 3.6.1 to 3.6.2\n\nBumps `ktor` from 3.6.1 to 3.6.2.\n\nUpdates `io.ktor:ktor-server-core` from 3.6.1 to 3.6.2\n- [Release notes](https://github.com/ktorio/ktor/releases)\n- [Changelog](https://github.com/ktorio/ktor/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/ktorio/ktor/compare/3.6.1...3.6.2)\n\nUpdates `io.ktor:ktor-client-java` from 3.6.1 to 3.6.2\n- [Release notes](https://github.com/ktorio/ktor/releases)\n- [Changelog](https://github.com/ktorio/ktor/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/ktorio/ktor/compare/3.6.1...3.6.2)\n\nUpdates `io.ktor:ktor-server-test-host` from 3.6.1 to 3.6.2\n- [Release notes](https://github.com/ktorio/ktor/releases)\n- [Changelog](https://github.com/ktorio/ktor/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/ktorio/ktor/compare/3.6.1...3.6.2)\n\n---\nupdated-dependencies:\n- dependency-name: io.ktor:ktor-client-java\n  dependency-version: 3.6.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n- dependency-name: io.ktor:ktor-server-core\n  dependency-version: 3.6.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n- dependency-name: io.ktor:ktor-server-test-host\n  dependency-version: 3.6.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-04T22:21:33+01:00",
+          "tree_id": "696e1f67d25e184c7f81030d70ff1b85a718ea37",
+          "url": "https://github.com/diareuse/spike/commit/76c73eb6c2507be09bc520a432dced0a4453ec21"
+        },
+        "date": 1796424420531,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "spike clean build",
+            "value": 2144.94,
+            "unit": "ms"
+          },
+          {
+            "name": "spike ABI change",
+            "value": 1118.745,
+            "unit": "ms"
+          },
+          {
+            "name": "spike non-ABI change",
+            "value": 1032.77,
+            "unit": "ms"
+          },
+          {
+            "name": "spike resolve from graph",
+            "value": 2.615908897065782,
+            "unit": "us"
+          },
+          {
+            "name": "spike cold start",
+            "value": 173691.55550000002,
+            "unit": "us"
+          },
+          {
+            "name": "spike open screen",
+            "value": 0.0031263678399079823,
             "unit": "us"
           }
         ]
